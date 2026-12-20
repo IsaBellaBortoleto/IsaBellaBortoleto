@@ -5,6 +5,17 @@
 
 # 🔍 Check out my projects
 
+## 🚗 Featured: V-GUARD
+**[V-GUARD](https://github.com/V-guard-org)** — Multisensor telemetry and driver-safety monitoring platform *(team project, UTFPR)*. A driver-facing camera detects fatigue and distraction, which is correlated with vehicle telemetry (GPS, OBD-II, IMU) into single events, stored offline-first on a Raspberry Pi and synced to a backend.
+
+What I built:
+- **[Event Manager](https://github.com/V-guard-org/gerenciador_eventos)** — Local-first event manager: stores telemetry, events and photos on the SD card (SQLite), keeps an offline queue and syncs over Wi-Fi/4G *(Python)*
+- **[Backend](https://github.com/V-guard-org/backend)** — REST API that receives data from the Raspberry Pi and serves the dashboard, with automated tests *(FastAPI · PostgreSQL)*
+- **[Dashboard](https://github.com/V-guard-org/dashboard)** — Web panel for events, photos, trajectory map, telemetry and device health, with login *(HTML · CSS · JavaScript)*
+
+## ⚙️ Operating Systems
+- **[Multitasking OS Scheduler Simulator](https://github.com/IsaBellaBortoleto/so_scheduler_sim)** — Preemptive time-sharing and real-time scheduler simulator with multiple processors, Rate Monotonic and Earliest Deadline First, Gantt-chart visualization in a browser UI and automated tests; builds with Make into a single dependency-free executable *(C · HTML/CSS/JS)*
+
 ## 🔌 Electronics & Embedded Systems
 - **[HDB3 Line Coding](https://github.com/IsaBellaBortoleto/codificacao_de_linha)** — Real communication system between multiple computers implementing HDB3 line coding, using three ESP32 boards as radio links (ESP-NOW) and a Python desktop GUI with XOR encryption, extended ASCII encoding and waveform plotting *(Python · C++ · ESP32)*
 - **[16-bit Microprocessor](https://github.com/IsaBellaBortoleto/microprocessador_v2)** — Custom accumulator-based 16-bit microprocessor designed from scratch in VHDL, with ALU, control unit, register bank, RAM/ROM and its own assembly instruction set — simulated with GHDL + GTKWave *(VHDL)*
@@ -27,6 +38,8 @@
 ![VHDL](https://img.shields.io/badge/VHDL-543978?style=for-the-badge)
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/postgresql-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
 
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.vercel.app/api?username=IsaBellaBortoleto&theme=radical&hide_border=false&include_all_commits=true&count_private=false&cache_seconds=86400)<br/>
